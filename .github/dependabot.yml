@@ -18,7 +18,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    registries:
+      - dockerhub
   - package-ecosystem: "docker-compose"
     directory: "/"
     schedule:
       interval: "weekly"
+    registries:
+      - dockerhub
