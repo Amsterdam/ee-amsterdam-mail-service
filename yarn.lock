@@ -2391,10 +2391,10 @@
   resolved "https://registry.yarnpkg.com/@swc/helpers/-/helpers-0.5.24.tgz#b1a41a35fcfb1413564981be1bab04b46168961b"
   integrity sha512-6tcXo4kA8HgGO7AVmawB57RYi/piBPYVHVcO6dXjX+SZw8GoHmi262sp4v2Ha2kNP9Cx84qei27yT+fjS1lxgg==
 
-"@swc/plugin-transform-imports@^18.0.3":
-  version "18.0.4"
-  resolved "https://registry.yarnpkg.com/@swc/plugin-transform-imports/-/plugin-transform-imports-18.0.4.tgz#ee5ab0e1b94d4d6ad0f57bc146ba2e71a2e24b7c"
-  integrity sha512-1nVhBLONJ+dvpCRP6pDPe9rZlHVX0D53tTgaShN7dNkOOiRvdnEFigvvjnYrMgJPLf4idJBSVxhb1Gbxv7fjJw==
+"@swc/plugin-transform-imports@^18.0.6":
+  version "18.0.6"
+  resolved "https://registry.yarnpkg.com/@swc/plugin-transform-imports/-/plugin-transform-imports-18.0.6.tgz#3a60a452d1afcd766f76a22eb805ef5ed24256d8"
+  integrity sha512-G5hyXUadQ/Ony9Y20hQQ/42dx7ToX6gW2Z97eUD9Skz8TLPRj9JJiYfFmawudqhzl+Iga1wy0wOuA8yW2kZwYg==
   dependencies:
     "@swc/counter" "^0.1.3"
 
