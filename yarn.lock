@@ -2131,10 +2131,10 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.2.tgz#78d476333d85d5b1c792e257bca74ba080da49a4"
   integrity sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==
 
-"@react-email/render@>=2.3.1":
-  version "2.3.1"
-  resolved "https://registry.yarnpkg.com/@react-email/render/-/render-2.3.1.tgz#42c3561eb41e61595e838000e47ddc7d5438f99e"
-  integrity sha512-suLxph30AiKy40PPSLQvpZIoQAz5wZ9Vucj+3XlAS1GWWa//TAqysqaa7rorKWNw18I7UxqvjCOj/TFPJeF6nA==
+"@react-email/render@>=2.3.2":
+  version "2.3.2"
+  resolved "https://registry.yarnpkg.com/@react-email/render/-/render-2.3.2.tgz#af7b8d84d4547013da85f0a9fc0f79c50619b8a8"
+  integrity sha512-HL2/Ghh3CnCmJrwHldHAikHJpLKEKBcyaTLDxiDgGgawFuPjnvmgSZBnM0kB1BhOgSuVlTsnB5NLYoEC9jw6dA==
   dependencies:
     entities "^4.5.0"
     html-to-text "^10.0.1"
@@ -5732,14 +5732,14 @@ react-dom@^19.3.0:
   dependencies:
     scheduler "^0.28.0"
 
-react-email@^6.11.3:
-  version "6.11.19"
-  resolved "https://registry.yarnpkg.com/react-email/-/react-email-6.11.19.tgz#8f838d34bffab27475f8c7c65027bd219843dc9a"
-  integrity sha512-0yvUV6xjVG2YKl7RqZQursjU/dCkefuS1BOIhIywIyJrKeRCKVyoa3NH1efIM1V3PQ9FKw3GfN3l23SOMfylYA==
+react-email@^6.11.21:
+  version "6.11.21"
+  resolved "https://registry.yarnpkg.com/react-email/-/react-email-6.11.21.tgz#2b6ab177bcc3265b4cac1b4fef79dc0b3ce6fdf2"
+  integrity sha512-QtBVpSK8HG/vj5oOYpufHGHvO5MEFaarYKxzPWVnaATm/5EzhooeWknWkeW7neyDCdPINilfnNY2VEje+CJO7A==
   dependencies:
     "@babel/parser" "7.29.2"
     "@babel/traverse" "7.29.0"
-    "@react-email/render" ">=2.3.1"
+    "@react-email/render" ">=2.3.2"
     chokidar "^5.0.0"
     commander "^13.0.0"
     conf "^15.0.2"
